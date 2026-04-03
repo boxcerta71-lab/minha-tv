@@ -1,0 +1,649 @@
+#EXTM3U
+#EXTINF:-1 group-title="Canais", TV Bahia
+https://tv.unirplay.com.br/media/n/BZiXmti4y2GYnG/a/720p/chunks.m3u8?ch=BZiXmti4y2GYnG&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Suabé
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5mJe0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5mJe0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Globo
+https://tv.unirplay.com.br/media/n/BZfJAdG/a/720p/chunks.m3u8?ch=BZfJAdG&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Verdes Mares
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKZmtaY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKZmtaY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", SBT - BA
+https://tv.unirplay.com.br/media/n/BZiXmti4y2GYoq/a/720p/chunks.m3u8?ch=BZiXmti4y2GYoq&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", SBT
+https://tv.unirplay.com.br/media/n/BZfJAdeY/a/720p/chunks.m3u8?ch=BZfJAdeY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", SBT - SP
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZi3nJu1/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZi3nJu1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Tv Universal
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtC1mtiW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtC1mtiW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", RecordTV - SP
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZndG0mJu0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZndG0mJu0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", RecordTV - BA
+https://tv.unirplay.com.br/media/n/BZiXmti4y2GYnW/a/720p/chunks.m3u8?ch=BZiXmti4y2GYnW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Band
+https://tv.unirplay.com.br/media/n/BZfJAde0/a/720p/chunks.m3u8?ch=BZfJAde0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Band - BA
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZe4nJqZ/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZe4nJqZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Band - SP
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZi3nJy5/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZi3nJy5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", RedeTV!
+https://tv.unirplay.com.br/media/n/BZfJAdK/a/720p/chunks.m3u8?ch=BZfJAdK&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Diario
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtC1mteZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtC1mteZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Tem - SP
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXntu2mdm3/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXntu2mdm3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Vanguarda - SP
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXntu2mduY/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXntu2mduY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", EPTV - SP
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXntu2mte3/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXntu2mte3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Globo Sergipe
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZnJy0ndaW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZnJy0ndaW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", MasterChef
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG4ntuY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG4ntuY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TVE
+https://tv.unirplay.com.br/media/n/BZfJAdiZ/a/720p/chunks.m3u8?ch=BZfJAdiZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Futura
+https://tv.unirplay.com.br/media/n/BZfJAdi3/a/720p/chunks.m3u8?ch=BZfJAdi3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Senado
+https://tv.unirplay.com.br/media/n/BZfJAdiW/a/720p/chunks.m3u8?ch=BZfJAdiW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Justiça
+https://tv.unirplay.com.br/media/n/BZfJAdi2/a/720p/chunks.m3u8?ch=BZfJAdi2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Câmara
+https://tv.unirplay.com.br/media/n/BZfJAde3/a/720p/chunks.m3u8?ch=BZfJAde3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Ulbra TV
+https://tv.unirplay.com.br/media/n/BZfJAdi4/a/720p/chunks.m3u8?ch=BZfJAdi4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Brasil
+https://tv.unirplay.com.br/media/n/BZfJAde4/a/720p/chunks.m3u8?ch=BZfJAde4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Canal Educação
+https://tv.unirplay.com.br/media/n/BZfJAdy/a/720p/chunks.m3u8?ch=BZfJAdy&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rede Familia
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtq0ndK0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtq0ndK0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Pampa
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2G4mdaZmJC/a/720p/chunks.m3u8?ch=BZi1nZuZy2G4mdaZmJC&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rede Metropolitano
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYndaYntK1/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYndaYntK1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Vivax TV
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GYnJm0ndKZ/a/720p/chunks.m3u8?ch=BZu3mZeXy2GYnJm0ndKZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", LMC+
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYntC1nZe4/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYntC1nZe4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", C3 TV
+https://tv.unirplay.com.br/media/n/BZjJAde1nJK1mtK2nJq/a/720p/chunks.m3u8?ch=BZjJAde1nJK1mtK2nJq&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Brasil News
+https://tv.unirplay.com.br/media/n/BZq5ndC1y2GZndeZodu3/a/720p/chunks.m3u8?ch=BZq5ndC1y2GZndeZodu3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Testemade Brasil
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZndeZnZeW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZndeZnZeW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BBB26  Mosaico 1
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZntGYmJyY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZntGYmJyY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BBB26  Academia Nivea 2
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZntGYmJy5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZntGYmJy5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BBB26   3
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZntGYmJCW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZntGYmJCW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BBB26  4
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZntGYmJCX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZntGYmJCX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BBB26 Piscina 5
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZntGYmZaZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZntGYmZaZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BBB26 Super Cimed
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZntGYmZa0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZntGYmZa0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BBB26  Quarto Eternidade 7
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZntGYmZa1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZntGYmZa1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BBB26  8 Sonho Grande Amor
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZntGYmZa2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZntGYmZa2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BBB26  9 Sonho de Voar
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZntGYmZa3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZntGYmZa3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais",  BBB26 Sonho Ser Milionario
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZnJa1mZe2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZnJa1mZe2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BBB26 Cozinha 2
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZnJa1mZe5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZnJa1mZe5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Mundo Doc Brasil Paralelo
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYmJmYody1/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYmJmYody1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Yupi
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZi4odC4/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZi4odC4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Geekdot Channel
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYmZmYmdG0/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYmZmYmdG0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Loading TV
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GYodq3nZG3/a/720p/chunks.m3u8?ch=BZu3mZeXy2GYodq3nZG3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Brasil 2
+https://tv.unirplay.com.br/media/n/BZfJAde1/a/720p/chunks.m3u8?ch=BZfJAde1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Sesc TV
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2G0nZyWmty/a/720p/chunks.m3u8?ch=BZi1nZuZy2G0nZyWmty&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Com Brasil
+https://tv.unirplay.com.br/media/n/BZjJAdG3mZu4na/a/720p/chunks.m3u8?ch=BZjJAdG3mZu4na&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TVídeoNews
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2G5ndu2otC/a/720p/chunks.m3u8?ch=BZi1nZuZy2G5ndu2otC&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Tenda TV SP
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmdaYotG1/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmdaYotG1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", D+ TV
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmdm3nZeY/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmdm3nZeY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV A Folha
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmdm3nZeZ/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmdm3nZeZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", BR Super TV
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmdm3nZeZ/a/BZi1nZuZy2GXmdm3nZeZ/720p/chunks.m3u8?ch=BZi1nZuZy2GXmdm3nZeZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", VRT Channel
+https://tv.unirplay.com.br/media/n/BZqWmZC4y2GXmtyXntu4/a/720p/chunks.m3u8?ch=BZqWmZC4y2GXmtyXntu4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Canal 40grausTV
+https://tv.unirplay.com.br/media/n/BZu5otm5y2GXoty4mdeZ/a/720p/chunks.m3u8?ch=BZu5otm5y2GXoty4mdeZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Canal CNB TV
+https://tv.unirplay.com.br/media/n/BZqWmZC4y2GXmZy3nJu2/a/720p/chunks.m3u8?ch=BZqWmZC4y2GXmZy3nJu2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", QTal Channel
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmZm0nJaW/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmZm0nJaW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rede QDM
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmZm0ntK5/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmZm0ntK5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rede Mundo TV
+https://tv.unirplay.com.br/media/n/BZfJAde0odCXodG/a/720p/chunks.m3u8?ch=BZfJAde0odCXodG&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", LMC
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZi4odGX/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZi4odGX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Inspire
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZi4odGY/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZi4odGY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Reisen Clube TV
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GYotqWmduW/a/720p/chunks.m3u8?ch=BZu3mZeXy2GYotqWmduW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV + Pet
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GYodq3nZGW/a/720p/chunks.m3u8?ch=BZu3mZeXy2GYodq3nZGW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Kchef TV
+https://tv.unirplay.com.br/media/n/BZjJAde1nZe2odCWmZu/a/720p/chunks.m3u8?ch=BZjJAde1nZe2odCWmZu&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Mundo Criminal
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GZmJqXmtG0/a/720p/chunks.m3u8?ch=BZu3mZeXy2GZmJqXmtG0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Mundo Estelar
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GZmJqXmtGY/a/720p/chunks.m3u8?ch=BZu3mZeXy2GZmJqXmtGY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Mundo Fun
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GZmJqXmtC2/a/720p/chunks.m3u8?ch=BZu3mZeXy2GZmJqXmtC2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Spot
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtGZnJyZ/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtGZnJyZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Pix TV
+https://tv.unirplay.com.br/media/n/BZjJAdCY/a/720p/chunks.m3u8?ch=BZjJAdCY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Clip Station Rock
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZGYnJm0/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZGYnJm0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Clip Station
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYmJmXntu1/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYmJmXntu1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Clip Station Club
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYmJmYodq4/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYmJmYodq4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Clip Station Trap
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYmJmYoduX/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYmJmYoduX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Clip Station +
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYmJmYoduZ/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYmJmYoduZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", ClipStation Metal
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GYote2oti0/a/720p/chunks.m3u8?ch=BZu3mZeXy2GYote2oti0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Marrecas
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZGYnJqY/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZGYnJqY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Braza
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYmJm0mZCY/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYmJm0mZCY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Blits TV
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmZm0nJaX/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmZm0nJaX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Ultra
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZi4odC5/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZi4odC5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Líder
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZi4odGZ/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZi4odGZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Iconic
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZi4odGW/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZi4odGW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Top Filme
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtGZnJy1/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtGZnJy1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Top Emotion
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtKZnZC5/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtKZnZC5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Top Action
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtKZnZCW/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtKZnZCW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Top Family
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmJaZodq5/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmJaZodq5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Series Classic
+https://tv.unirplay.com.br/media/n/BZy2mdeWy2GYmZyYmJeZ/a/720p/chunks.m3u8?ch=BZy2mdeWy2GYmZyYmJeZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Aparecida
+https://tv.unirplay.com.br/media/n/BZfJAdiX/a/720p/chunks.m3u8?ch=BZfJAdiX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Novo Tempo
+https://tv.unirplay.com.br/media/n/BZjJAdC1/a/720p/chunks.m3u8?ch=BZjJAdC1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rede Vida
+https://tv.unirplay.com.br/media/n/BZfJAde5/a/720p/chunks.m3u8?ch=BZfJAde5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Canção Nova
+https://tv.unirplay.com.br/media/n/BZfJAde2/a/720p/chunks.m3u8?ch=BZfJAde2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Boas Novas Nacional
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtK3ntm3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtK3ntm3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rede Super
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtK3nty0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtK3nty0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", CNT
+https://tv.unirplay.com.br/media/n/BZfJAdi0/a/720p/chunks.m3u8?ch=BZfJAdi0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", RIT
+https://tv.unirplay.com.br/media/n/BZfJAdi1/a/720p/chunks.m3u8?ch=BZfJAdi1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Evangelizar
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2G3mJi0odG/a/720p/chunks.m3u8?ch=BZi1nZuZy2G3mJi0odG&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Mundo Maior
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYmZi1mtyW/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYmZi1mtyW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Verdade
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYndq3nJaZ/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYndq3nJaZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", SBN TV
+https://tv.unirplay.com.br/media/n/BZe2mJuWy2GYndm3mZKZ/a/720p/chunks.m3u8?ch=BZe2mJuWy2GYndm3mZKZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Feliz
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GYodi3mZqY/a/720p/chunks.m3u8?ch=BZu3mZeXy2GYodi3mZqY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Canal do Boi
+https://tv.unirplay.com.br/media/n/BZjJAdu0/a/720p/chunks.m3u8?ch=BZjJAdu0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Agro Canal
+https://tv.unirplay.com.br/media/n/BZjJAdu2/a/720p/chunks.m3u8?ch=BZjJAdu2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Canal Agro Brasil
+https://tv.unirplay.com.br/media/n/BZjJAdC2/a/720p/chunks.m3u8?ch=BZjJAdC2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Agroplus
+https://tv.unirplay.com.br/media/n/BZu5nJi1y2GZmZe0ntu5/a/720p/chunks.m3u8?ch=BZu5nJi1y2GZmZe0ntu5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", PLAYBOY
+https://tv.unirplay.com.br/media/n/BZu5nJi1y2GZmZe0ntu5/a/BZu5nJi1y2GZmZe0ntu5/720p/chunks.m3u8?ch=BZu5nJi1y2GZmZe0ntu5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Polishop
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2G0nZG4nta/a/720p/chunks.m3u8?ch=BZi1nZuZy2G0nZG4nta&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Al Jazeera TV
+https://tv.unirplay.com.br/media/n/BZjJAde1odyZndyXmdi/a/720p/chunks.m3u8?ch=BZjJAde1odyZndyXmdi&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV5 Monde
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2G2mZe2mdG/a/720p/chunks.m3u8?ch=BZi1nZuZy2G2mZe2mdG&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", NHK Word Japan
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtuZmZKX/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtuZmZKX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV  Rede Sempre
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXodm2nZGY/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXodm2nZGY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", PRIMER-TV
+https://tv.unirplay.com.br/media/n/BZe4ntu2y2GZnG/a/720p/chunks.m3u8?ch=BZe4ntu2y2GZnG&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rede Metrópole
+https://tv.unirplay.com.br/media/n/BZjJAde1nJCXodeWmZC/a/720p/chunks.m3u8?ch=BZjJAde1nJCXodeWmZC&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", REDE UTV BRASIL
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2G2nJa3mdm/a/720p/chunks.m3u8?ch=BZi1nZuZy2G2nJa3mdm&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Chroma TV
+https://tv.unirplay.com.br/media/n/BZjJAdG1nJa1mq/a/720p/chunks.m3u8?ch=BZjJAdG1nJa1mq&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Carioca
+https://tv.unirplay.com.br/media/n/BZjJAdG2mZy2oq/a/720p/chunks.m3u8?ch=BZjJAdG2mZy2oq&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Guarulhos
+https://tv.unirplay.com.br/media/n/BZjJAdKXmdK3nG/a/720p/chunks.m3u8?ch=BZjJAdKXmdK3nG&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Masper TV
+https://tv.unirplay.com.br/media/n/BZjJAdeWmZa1nZe/a/720p/chunks.m3u8?ch=BZjJAdeWmZa1nZe&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV metropolitana Rio
+https://tv.unirplay.com.br/media/n/BZqWmZC4y2GXmdyYmJq4/a/720p/chunks.m3u8?ch=BZqWmZC4y2GXmdyYmJq4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Caravelas
+https://tv.unirplay.com.br/media/n/BZqWmZC4y2GXmdyYmJq4/a/BZqWmZC4y2GXmdyYmJq4/720p/chunks.m3u8?ch=BZqWmZC4y2GXmdyYmJq4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV WTJ Minas
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmdy4mtqW/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmdy4mtqW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Grande Natal
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmtiXmZmX/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmtiXmZmX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Central TV
+https://tv.unirplay.com.br/media/n/BZqWmZC4y2GXmtyXndK4/a/720p/chunks.m3u8?ch=BZqWmZC4y2GXmtyXndK4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Tv Planalto Norte
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmJq4mJeZ/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmJq4mJeZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Santa
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmJq4mJeY/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmJq4mJeY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", IBI Tv
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXmJq4mJeY/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXmJq4mJeY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Catve
+https://tv.unirplay.com.br/media/n/BZqWmZC4y2GXmZu1ota1/a/720p/chunks.m3u8?ch=BZqWmZC4y2GXmZu1ota1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Catve 2
+https://tv.unirplay.com.br/media/n/BZqWmZC4y2GXmZu1ota2/a/720p/chunks.m3u8?ch=BZqWmZC4y2GXmZu1ota2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Master TV
+https://tv.unirplay.com.br/media/n/BZqWmZC4y2GXmZuWmtK3/a/720p/chunks.m3u8?ch=BZqWmZC4y2GXmZuWmtK3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Brusque
+https://tv.unirplay.com.br/media/n/BZqWmZC4y2GXmZG5mtuY/a/720p/chunks.m3u8?ch=BZqWmZC4y2GXmZG5mtuY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", SPTV
+https://tv.unirplay.com.br/media/n/BZu5otm5y2GYmdG3mtu3/a/720p/chunks.m3u8?ch=BZu5otm5y2GYmdG3mtu3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Radio Campinas AM/FM
+https://tv.unirplay.com.br/media/n/BZu5nJi1y2GZndaXotqY/a/720p/chunks.m3u8?ch=BZu5nJi1y2GZndaXotqY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", SBT - RJ
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZiXnZa0/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZiXnZa0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Band - RJ
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZiXnZe1/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZiXnZe1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Record TV - RJ
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2GXnZiXnZe0/a/720p/chunks.m3u8?ch=BZi1nZuZy2GXnZiXnZe0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", InterTV - RJ
+https://tv.unirplay.com.br/media/n/BZi0oti0y2GXntCXmJuZndi0/a/720p/chunks.m3u8?ch=BZi0oti0y2GXntCXmJuZndi0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Globo - RJ
+https://tv.unirplay.com.br/media/n/BZe2mJuWy2GZmdmWnZCY/a/720p/chunks.m3u8?ch=BZe2mJuWy2GZmdmWnZCY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Globo - SP
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GZmJuZodi2/a/720p/chunks.m3u8?ch=BZu3mZeXy2GZmJuZodi2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", UFC Fight Pass
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG4ndGY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG4ndGY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Multishow
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG4ndC3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG4ndC3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TNT NOVELAS  HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmty1nJm4/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmty1nJm4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HGTV HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5mJm5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5mJm5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Premiere Clube 1 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5mJmX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5mJmX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Premiere 2 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5mJmY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5mJmY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Premiere 3 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5mJm1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5mJm1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Premiere 4 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5mJm2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5mJm2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Premiere 5 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5mJm3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5mJm3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Premiere  6 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmty1nJG4/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmty1nJG4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Premiere 7 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJaZmte0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJaZmte0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Premiere 8
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJaZmte1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJaZmte1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Paramount Conmebol 1
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4mZG2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4mZG2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Paramount Conmebol  2
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4mZG4/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4mZG4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Paramount Conmebol  3
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4mZG1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4mZG1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Paramount Conmebol  4
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4mZK5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4mZK5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Cazé TV 01 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmti5nZu3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmti5nZu3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Cazé TV 02 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmti5nZyW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmti5nZyW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Cazé TV 03 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmti5nZy0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmti5nZy0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Espn Extra HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKWmtC5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKWmtC5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Espn 1 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmteYoduZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmteYoduZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Espn 2 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ndmW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ndmW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Espn 3 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ndmX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ndmX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Espn 4 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ndmY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ndmY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", ESPN 5 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZndC3nte1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZndC3nte1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Espn 6 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ndm0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ndm0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Sportv 1 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ndm3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ndm3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Sportv 2 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ndm4/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ndm4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Sportv 3 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ndm5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ndm5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Sportv 4
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZnJe0mZaX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZnJe0mZaX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Band Sport HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKYmZm1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKYmZm1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO MAX 1
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtqWmJe0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtqWmJe0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO MAX 2
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtqWmJe1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtqWmJe1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO MAX 3
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtqWmJe2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtqWmJe2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO MAX 4
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtqWmJe3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtqWmJe3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Food Network Comidas HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtqWmJiW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtqWmJiW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Telecine Premium HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5nteX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5nteX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Telecine Action HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5nteY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5nteY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Telecine Touch HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5nteZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5nteZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Telecine Pipoca HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5nte0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5nte0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Telecine Cult HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5nte1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5nte1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Telecine Fun HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5nte2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5nte2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Lifetime HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdK5ntiX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdK5ntiX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Universal TV HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ode1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ode1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Studio Universal HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ode2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ode2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ode3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ode3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", WOOHOO
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtq4odG1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtq4odG1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO Plus HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZnde5mJu5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZnde5mJu5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO 2 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ode4/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ode4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO Signature HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ode5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ode5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO Family HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odiW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odiW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO Pop HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odiX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odiX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO Mundi HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odiY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odiY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HBO Xtreme HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odiZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odiZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Warner Channel HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odi0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odi0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TNT Séries HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odi1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odi1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Space HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odi2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odi2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Cinemax HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odi3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odi3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TCM HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odi3/a/BZK0nJG4y2GZmdG5odi3/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odi3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Tv 100% Caipira
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odi5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odi5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Megapix HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odm5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odm5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Patrulha Canica 24H
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odmW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odmW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Sony Channel HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odm1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odm1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", AMC HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odm2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odm2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", AXN HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odm3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odm3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", A&E HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odm4/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odm4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Todo Mundo Odeia o Cris
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJCYotiY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJCYotiY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Maluco no Pedaço
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJCYotiY/a/BZK0nJG4y2GZmJCYotiY/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJCYotiY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Chaves
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odmZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odmZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Eu a Patroa e as Crianças
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odmX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odmX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Chapolin
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJCYnJuZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJCYnJuZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Discovery Kids HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKWmJu4/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKWmJu4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Nickelodeon Clássico
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG4ndC5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG4ndC5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Nickelodean Bob Esponja
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG4ndGW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG4ndGW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Cartoon Network HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKYmZyX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKYmZyX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Gloobinho HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKZotq2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKZotq2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Gloob Hd
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdK5ndKZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdK5ndKZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", SBT NEWS
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtGZmtq0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtGZmtq0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Discovery Theater
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtGZmtuY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtGZmtuY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Galinha Pintadinha 24h
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtGZmtq4/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtGZmtq4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Desenhos Clássicos
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdK1nJi0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdK1nJi0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Animal Planet HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odeX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odeX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Discovery Channel HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5oda1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5oda1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", History Channel HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5oda2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5oda2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", History 2 HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5ode0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5ode0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", ID Investigação Discovery
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdG5odeY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdG5odeY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", E! HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKZodCZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKZodCZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Fish Tv
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdK0mtaW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdK0mtaW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Discovery Turbo HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKXmZa4/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKXmZa4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Discovery Home & Health
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKYmZCZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKYmZCZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Discovery Sciencie
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKYmZKW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKYmZKW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TLC HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKYmZKZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKYmZKZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Discovery World HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZndC4ntu1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZndC4ntu1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Combate HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKYmZK5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKYmZK5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Band News
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKZoduZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKZoduZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", CNN Brasil
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKZodu0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKZodu0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Record News
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKZodu1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKZodu1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Globo News
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKZodu2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKZodu2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Jovem Pan
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKZotmX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKZotmX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", GNT
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmdKZotqW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmdKZotqW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Turma da Monica
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4ndqX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4ndqX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Rá Tim Bum
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4ndqY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4ndqY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Runtime Crimes
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4ndq0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4ndq0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Runtime  Romance
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4ndq1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4ndq1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Runtime
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4ndq2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4ndq2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Runtime Comedia HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4ndq3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4ndq3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Runtime Ação
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4ndq4/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4ndq4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Runtime Familia HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4ndq5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4ndq5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Fifa +
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4nduW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4nduW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Sabor Arte e Receitas HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4nduX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4nduX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Manual do Mundo HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmta4nduY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmta4nduY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TNT SPORT
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtqWmJqY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtqWmJqY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Amazon Prime 1
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmti5nZCW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmti5nZCW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Amazon Prime 2
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJeXmde3/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJeXmde3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Maná Brasil
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJeXmtaW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJeXmtaW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Radio Serra Dourada
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJqZndyW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJqZndyW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Gospel Cartoon HD
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmZmZnZu5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmZmZnZu5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Ipiraí Web - Antônio Junior
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJiYmdq0/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJiYmdq0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Apalavra Original
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJKYnZKX/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJKYnZKX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Liberdade
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuWoa/a/720p/chunks.m3u8?ch=BZjJAdGWmtuWoa&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Grenal
+https://tv.unirplay.com.br/media/n/BZi1nZuZy2G4mde0oti/a/720p/chunks.m3u8?ch=BZi1nZuZy2G4mde0oti&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Continental
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuWmG/a/720p/chunks.m3u8?ch=BZjJAdGWmtuWmG&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio 104
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuWmW/a/720p/chunks.m3u8?ch=BZjJAdGWmtuWmW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Eldorado
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuWna/a/720p/chunks.m3u8?ch=BZjJAdGWmtuWna&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Pampa
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuWnq/a/720p/chunks.m3u8?ch=BZjJAdGWmtuWnq&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Caiçara
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuWnG/a/720p/chunks.m3u8?ch=BZjJAdGWmtuWnG&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Capão
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuWoq/a/720p/chunks.m3u8?ch=BZjJAdGWmtuWoq&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Cidreira
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuXma/a/720p/chunks.m3u8?ch=BZjJAdGWmtuXma&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Tramandaí
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuXmq/a/720p/chunks.m3u8?ch=BZjJAdGWmtuXmq&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Xangri-lá
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuXmG/a/720p/chunks.m3u8?ch=BZjJAdGWmtuXmG&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Imbé
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuXmW/a/720p/chunks.m3u8?ch=BZjJAdGWmtuXmW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Torres
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtuXoa/a/720p/chunks.m3u8?ch=BZjJAdGWmtuXoa&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Premium
+https://tv.unirplay.com.br/media/n/BZjJAdGWmtu1nW/a/720p/chunks.m3u8?ch=BZjJAdGWmtu1nW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Boa Nova
+https://tv.unirplay.com.br/media/n/BZu4mJe1y2GYndq1nZu3/a/720p/chunks.m3u8?ch=BZu4mJe1y2GYndq1nZu3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", ClipStation Rádio
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GYote2oti5/a/720p/chunks.m3u8?ch=BZu3mZeXy2GYote2oti5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Radio Povo
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtGZmdeY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtGZmdeY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Radio Sabia Coite
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtGZmde5/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtGZmde5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio CBN Salvador 100.7 FM
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtGZmtmY/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtGZmtmY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Fogo e Gloria
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmtGZmtm2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmtGZmtm2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Radio Sisal FM
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZmJiYmdmZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZmJiYmdmZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Evangelizar
+https://tv.unirplay.com.br/media/n/BZjJAdC1odm4oa/a/720p/chunks.m3u8?ch=BZjJAdC1odm4oa&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Vibe
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZntu3/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZntu3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", HeartBreak
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnJaX/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnJaX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", POP Brasil
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnJa3/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnJa3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Time
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnJCZ/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnJCZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Flash Back
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnJG1/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnJG1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Forro
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnJG4/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnJG4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Romantica
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnJK1/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnJK1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", POP Anos 80
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZaZ/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZaZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", MPB
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZa4/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZa4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Metal
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZiW/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZiW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TOP Internacional
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZiY/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZiY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Hits FM
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZi2/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZi2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", POP Rock
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZmX/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZmX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Barzinho
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZm4/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZm4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Sertanejo Raiz
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZqW/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZqW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rock Baladas
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZCW/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZCW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TOP Brasil
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZCZ/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZCZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Funcional HIT
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZnZGW/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZnZGW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Axe Anos 90
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodeY/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodeY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Infantil
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZode0/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZode0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Reggae
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZode4/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZode4&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Jazz
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodi1/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodi1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Funk
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodqZ/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodqZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Hip Hop
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodq3/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodq3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Allteen
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZoduX/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZoduX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Academia
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodu2/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodu2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Pagode Anos 90
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodu5/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodu5&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Party
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodG0/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodG0&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Alma Sertaneja
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodG3/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodG3&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Relax
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodKW/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodKW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Super Rock
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodKY/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodKY&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Punk Rock
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GYmtyZodK1/a/720p/chunks.m3u8?ch=BZe2mJq4y2GYmtyZodK1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Rádio Express
+https://tv.unirplay.com.br/media/n/BZe2mJq4y2GXodG4oteZ/a/720p/chunks.m3u8?ch=BZe2mJq4y2GXodG4oteZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Disney + 3
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZnda1ntm1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZnda1ntm1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Disney + 4
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZnda1ntm2/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZnda1ntm2&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", TV Gideões 
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZnda1ntCZ/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZnda1ntCZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", RBTV
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZnda1ntCZ/a/BZK0nJG4y2GZnda1ntCZ/720p/chunks.m3u8?ch=BZK0nJG4y2GZnda1ntCZ&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", ClipStation English
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GZmty3nJaX/a/720p/chunks.m3u8?ch=BZu3mZeXy2GZmty3nJaX&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", ClipStation Spanish
+https://tv.unirplay.com.br/media/n/BZu3mZeXy2GZmty3ntK1/a/720p/chunks.m3u8?ch=BZu3mZeXy2GZmty3ntK1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Mr Bean Animated
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZndGXodi1/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZndGXodi1&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
+#EXTINF:-1 group-title="Canais", Canal do Artesanato 
+https://tv.unirplay.com.br/media/n/BZK0nJG4y2GZndK2otuW/a/720p/chunks.m3u8?ch=BZK0nJG4y2GZndK2otuW&t=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzYwOTkxMTYsImlhdCI6MTc3NTIzNTExNiwic3ViIjoibWFpbi5vcmcjMTc2MDU5MzM2MyJ9.373nq8tKCKEvH2oyh3GgMp1dkbQ7jer0umvzsdYXRW0
